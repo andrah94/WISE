@@ -10,7 +10,7 @@ import { Tilt } from '@/components/ui/tilt'
 import { cn } from '@/lib/utils'
 import {
   AMAZON, APPLE_BOOKS, BOOK_URL, CAREER_URL, EMAIL, EMAIL_RE, GLENN_IG, GLENN_IN, IMG,
-  BOOKS_PAGE, CREWXSCAPE_STORE, NOVELTY_STORE, SPENDING_TRIGGER_TRACKER, STILL_VISION_FOUNDING_50, STILL_VISION_PAGE, STILL_VISION_STORE, TIKTOK_ASK_GROW_WONDER, TIKTOK_MONEY_MIRROR, TOOLKIT, WONDER_CARDS,
+  BOOKS_PAGE, CREWXSCAPE_STORE, NOVELTY_STORE, SPENDING_TRIGGER_TRACKER, STILL_VISION_FOUNDING_50, STILL_VISION_IG, STILL_VISION_PAGE, STILL_VISION_STORE, TIKTOK_ASK_GROW_WONDER, TIKTOK_MONEY_MIRROR, TOOLKIT, WONDER_CARDS,
   openCalendly, sendToHQ, subscribeNewsletter, track, wix, withParams,
 } from '@/data'
 
@@ -294,14 +294,15 @@ export default function Links() {
             <LinkRow i={1} r={{ key: 'discover_still_vision', title: 'Discover Still Vision', note: 'The anthem and the book in one place', media: <Photo src="/img/still-vision-cover.svg" pos="top" />, href: STILL_VISION_PAGE }} />
             <LinkRow i={2} r={{ key: 'all_books', title: 'All books', note: 'Every book by Glenn E. Windom II in one place', media: <Photo src="/img/money-mirror.webp" pos="top" />, href: BOOKS_PAGE }} />
             <LinkRow i={3} r={{ key: 'still_vision_store', title: 'Still Vision Store', note: 'Hoodies, tees and caps', media: <Logo src="/img/still-vision-hoodie.webp" bg="#f4ede0" pad="p-0.5" />, href: STILL_VISION_STORE }} />
-            <BookCard i={4} cover="/img/money-mirror.webp" alt="The Money Mirror by Glenn Windom II" label="My book" title={<>The Money <em className="italic">Mirror</em></>} tagline="Money isn’t math, it’s mental.">
+            <LinkRow i={4} r={{ key: 'still_vision_instagram', title: 'Still Vision on Instagram', note: '@stillvisioncollective', media: <Logo src="/img/brands/instagram.svg" />, href: STILL_VISION_IG }} />
+            <BookCard i={5} cover="/img/money-mirror.webp" alt="The Money Mirror by Glenn Windom II" label="My book" title={<>The Money <em className="italic">Mirror</em></>} tagline="Money isn’t math, it’s mental.">
               {storeBtn(AMAZON, 'book_amazon', <>Amazon<ArrowUpRight className="size-3.5" /></>)}
               {storeBtn(APPLE_BOOKS, 'book_apple', <><img src="/img/brands/apple.svg" alt="" className="-mt-0.5 size-3.5" />Books<ArrowUpRight className="size-3.5" /></>)}
               {storeBtn(TOOLKIT, 'toolkit', <>Toolkit<ArrowUpRight className="size-3.5" /></>)}
             </BookCard>
-            <LinkRow i={5} r={{ key: 'check_in', title: 'Money Mirror Check-In', note: 'Five questions · two minutes', media: <Photo src="/img/money-mirror.webp" pos="top" />, href: site('#check-in') }} />
-            <LinkRow i={6} r={{ key: 'tiktok_money_mirror', title: 'The Money Mirror', note: 'TikTok · The mindset side of money', media: <Logo src="/img/brands/tiktok.svg" />, href: TIKTOK_MONEY_MIRROR }} />
-            <LinkRow i={7} r={{ key: 'spending_trigger_tracker', title: 'Spending Trigger Tracker', note: 'Free sample from The Money Mirror Toolkit', media: <Masthead text="MM" />, href: SPENDING_TRIGGER_TRACKER }} />
+            <LinkRow i={6} r={{ key: 'check_in', title: 'Money Mirror Check-In', note: 'Five questions · two minutes', media: <Photo src="/img/money-mirror.webp" pos="top" />, href: site('#check-in') }} />
+            <LinkRow i={7} r={{ key: 'tiktok_money_mirror', title: 'The Money Mirror', note: 'TikTok · The mindset side of money', media: <Logo src="/img/brands/tiktok.svg" />, href: TIKTOK_MONEY_MIRROR }} />
+            <LinkRow i={8} r={{ key: 'spending_trigger_tracker', title: 'Spending Trigger Tracker', note: 'Free sample from The Money Mirror Toolkit', media: <Masthead text="MM" />, href: SPENDING_TRIGGER_TRACKER }} />
           </Section>
 
           <Section label="Watch and follow">
